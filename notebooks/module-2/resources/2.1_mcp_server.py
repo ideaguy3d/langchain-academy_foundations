@@ -28,7 +28,6 @@ def search_web(query: str) -> Dict[str, Any]:
 def github_file():
     """
     Resource for accessing langchain-ai/langchain-mcp-adapters/README.md file
-
     """
     url = f"https://raw.githubusercontent.com/langchain-ai/langchain-mcp-adapters/main/README.md"
     try:
